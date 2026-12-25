@@ -22,24 +22,9 @@ Engineer at [CekatAI](https://cekat.ai), building backend services, infrastructu
 
 <br clear="right">
 
-## Work
+## Stats
 
-**CekatAI** · Senior Full Stack Engineer · 2026 - Present<br>Stability of the main chat product, the redesign and migration of its core chat service, and the migration of its database.
-
-**SingaPay** · Senior Full Stack Engineer · 2026<br>Virtual account generation, from 2-3 minutes to under a second.
-
-**Traveloka** · Software Engineer · 2024 - 2026<br>Backend for transport, activities and cruises, and a module that cut the effort of adding a provider by 95%.
-
-**Kamoro Maxima Integra** · Junior Developer · 2023 - 2024<br>Safety audit and transport systems for mining at PT Freeport Indonesia.
-
-**Bina Nusantara University** · Software Engineer · 2020 - 2023<br>Automatic class attendance through Zoom, and the student portal. Also where I studied Computer Science: best graduate, with a GPA of 3.94/4.0.
-
-## Skills
-
-**Programming**<br>Python · TypeScript · JavaScript · Go · Java · C · C++ · C# · PHP · Bash
-
-**Frameworks**<br>Node.js · Spring · .NET · FastAPI · Flask · Django · Laravel · React · Vue · TensorFlow
-
-**Data**<br>PostgreSQL · MongoDB · Redis · DynamoDB · Elasticsearch
-
-**Infrastructure**<br>AWS · GCP · Azure · Terraform · Docker · Linux · Git
+<p align="center">
+  <img src="activity.svg" width="415" alt="Contributions in the last year, week by week">
+  <img src="languages.svg" width="415" alt="Languages in my public repos">
+</p>

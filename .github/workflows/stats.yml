@@ -1,0 +1,23 @@
+name: Stats
+
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add activity.svg languages.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update stats'
+          git push
