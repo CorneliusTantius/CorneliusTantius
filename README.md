@@ -13,6 +13,6 @@ Engineer at [CekatAI](https://cekat.ai), building backend services, infrastructu
 ## Stats
 
 <p align="center">
-  <img src="activity.svg" width="415" alt="Contributions in the last year, week by week">
-  <img src="languages.svg" width="415" alt="Languages in my public repos">
+  <img src="activity.svg" width="400" alt="Contributions in the last year, week by week">
+  <img src="languages.svg" width="400" alt="Languages in my public repos">
 </p>
