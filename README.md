@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://corneliustantius.github.io/"><img src="banner.svg" width="100%" alt="Tantius Cornelius, Backend & Infrastructure Engineer"></a>
+  <a href="https://corneliustantius.github.io/"><img src="banner.svg" width="100%" alt="Tantius Cornelius, Software Engineer"></a>
 </p>
 
 <p align="center">
