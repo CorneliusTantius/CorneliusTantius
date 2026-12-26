@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Languages in public repos: TypeScript 78%, CSS 12%, Shell 7%, HTML 2%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Languages in public repos: C 75%, TypeScript 19%, CSS 2%, Shell 2%">
 <style>text{font:500 21px ui-sans-serif,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;fill:#eeeeef}.dim{font-weight:400;fill:#9b9b9e}.big{font-size:54px;font-weight:700;letter-spacing:-1px}.end{text-anchor:end}</style>
 <rect x="1" y="1" width="638" height="338" rx="24" fill="#161617" stroke="#2a2a2c" stroke-width="2"/>
 <text class="dim" x="32" y="52">Languages in public repos</text>
-<text x="32" y="108">TypeScript</text><text class="dim end" x="608" y="108">78%</text><rect x="32" y="120" width="446.8" height="8" rx="4" fill="#cfcfd1"/>
-<text x="32" y="168">CSS</text><text class="dim end" x="608" y="168">12%</text><rect x="32" y="180" width="71.3" height="8" rx="4" fill="#cfcfd1"/>
-<text x="32" y="228">Shell</text><text class="dim end" x="608" y="228">7%</text><rect x="32" y="240" width="42.4" height="8" rx="4" fill="#cfcfd1"/>
-<text x="32" y="288">HTML</text><text class="dim end" x="608" y="288">2%</text><rect x="32" y="300" width="11.2" height="8" rx="4" fill="#cfcfd1"/>
+<text x="32" y="108">C</text><text class="dim end" x="608" y="108">75%</text><rect x="32" y="120" width="434.0" height="8" rx="4" fill="#cfcfd1"/>
+<text x="32" y="168">TypeScript</text><text class="dim end" x="608" y="168">19%</text><rect x="32" y="180" width="108.3" height="8" rx="4" fill="#cfcfd1"/>
+<text x="32" y="228">CSS</text><text class="dim end" x="608" y="228">2%</text><rect x="32" y="240" width="10.9" height="8" rx="4" fill="#cfcfd1"/>
+<text x="32" y="288">Shell</text><text class="dim end" x="608" y="288">2%</text><rect x="32" y="300" width="9.3" height="8" rx="4" fill="#cfcfd1"/>
 </svg>
